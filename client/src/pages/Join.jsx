@@ -1,9 +1,34 @@
+import logo from "../assets/StreaklyTransparent.png";
+
 export default function Join() {
     return (
         <div className="flex min-h-screen items-center justify-center">
-            <div className="w-120">
+            <div className="w-110">
+                <div className="flex flex-row justify-center items-center gap-1 mb-3">
+                    <img src={ logo } alt="Streakly Logo" className="w-16 h-16" />
+                    <p className="text-[#1B1F1A] font-semibold text-[28px]">Streakly</p>
+                </div>
                 <div className="border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-7">
-                    <p>Join</p>
+                    <p className="font-semibold text-[28px] text-[#1B1F1A]">Welcome back!</p>
+                    <p className="text-[15px] text-[#5A6058]">Log in to keep your streaks going.</p>
+                    <div className="mt-5">
+                        <p className="text-[14px] text-[#1B1F1A]">Email</p>
+                        <input type="text" placeholder="you@example.com" className="w-full border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-2 mt-1 mb-3" />
+                    </div>
+                    <div className="mt-1">
+                        <div className="w-full flex flex-row justify-between items-center">
+                            <p className="text-[14px] text-[#1B1F1A]">Password</p>
+                            <p className="text-[14px] text-[#2F6B47] underline hover:cursor-pointer">Forgot Password?</p>
+                        </div>
+                        <input type="password" placeholder="********" className="w-full border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-2 mt-1 mb-3" />
+                    </div>
+                    <button className="w-full bg-[#2F6B47] text-[#FFFFFF] font-semibold text-[16px] rounded-[10px] p-3 mt-3 mb-5 hover:bg-[#4E8F64]">Log In</button>
+                    <div className="w-full flex flex-row justify-center items-center">
+                        <p className="text-[15px] text-[#5A6058] mt-1">New to Streakly? <span className="text-[15px] text-[#2F6B47] underline hover:cursor-pointer">Create an account</span></p>
+                    </div>
+                </div>
+                <div className="w-full flex flex-row justify-center items-center mt-7">
+                    <p className="text-[13px] text-[#5A6058]">Sign-in handled by Supabase Authentication</p>
                 </div>
             </div>
         </div>
