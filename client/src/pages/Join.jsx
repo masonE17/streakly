@@ -1,4 +1,6 @@
 import logo from "../assets/StreaklyTransparent.png";
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faArrowLeft } from '@fortawesome/free-solid-svg-icons';
 import { Link } from "react-router";
 
 export default function Join() {
@@ -22,15 +24,15 @@ export default function Join() {
                                 <p className="text-[14px] text-[#1B1F1A]">Password</p>
                                 <p className="text-[14px] text-[#2F6B47] underline hover:cursor-pointer">Forgot Password?</p>
                             </div>
-                            <input type="password" placeholder="********" className="w-full border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-2 mt-1 mb-3" />
+                            <input type="password" placeholder="••••••••" className="w-full border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-2 mt-1 mb-3" />
                         </div>
-                        <button className="w-full bg-[#2F6B47] text-[#FFFFFF] font-semibold text-[16px] rounded-[10px] p-3 mt-3 mb-5 hover:bg-[#4E8F64]">Log In</button>
+                        <button className="w-full bg-[#2F6B47] text-[#FFFFFF] font-semibold text-[16px] rounded-[10px] p-3 mt-3 mb-5 hover:bg-[#1F4A31]">Log In</button>
                         <div className="w-full flex flex-row justify-center items-center">
                             <p className="text-[15px] text-[#5A6058] mt-1">New to Streakly? <span className="text-[15px] text-[#2F6B47] underline hover:cursor-pointer">Create an account</span></p>
                         </div>
                     </div>
                     <div className="w-full flex justify-center items-center py-3 border-t border-[#DDE0D8] bg-[#F9FAF7]">
-                        <Link to="/" className="text-[14px] text-[#5A6058] hover:text-[#2F6B47] hover:cursor-pointer hover:underline p-1">Back to home</Link>
+                        <Link to="/" className="text-[14px] text-[#5A6058] hover:text-[#2F6B47] hover:cursor-pointer hover:underline p-1"><FontAwesomeIcon icon={faArrowLeft} className="mr-1"/>Back to home</Link>
                     </div>
                 </div>
                 <div className="w-full flex flex-row justify-center items-center mt-7">
