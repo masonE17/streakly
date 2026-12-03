@@ -28,7 +28,7 @@ export default function Join() {
                                 <div className="mt-1">
                                     <div className="w-full flex flex-row justify-between items-center">
                                         <p className="text-[14px] text-[#1B1F1A]">Password</p>
-                                        <p className="text-[14px] text-[#2F6B47] underline hover:cursor-pointer">Forgot Password?</p>
+                                        <Link to="/forgot-password" className="text-[14px] text-[#2F6B47] underline hover:cursor-pointer">Forgot Password?</Link>
                                     </div>
                                     <input type="password" placeholder="••••••••" className="w-full border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-2 mt-1 mb-3" />
                                 </div>
