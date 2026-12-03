@@ -1,11 +1,11 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import './index.css'
-import App from './App.jsx'
-import Stats from './pages/Stats.jsx'
-import Join from './pages/Join.jsx'
+import { StrictMode } from "react"
+import { createRoot } from "react-dom/client"
+import "./index.css"
+import App from "./App.jsx"
+import Stats from "./pages/Stats.jsx"
+import Join from "./pages/Join.jsx"
 import ForgotPassword from "./pages/ForgotPassword.jsx"
-import { createBrowserRouter, RouterProvider } from 'react-router'
+import { createBrowserRouter, RouterProvider } from "react-router"
 
 const router = createBrowserRouter([
   {
