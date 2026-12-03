@@ -6,7 +6,7 @@ import { Link } from "react-router";
 import { useState } from "react";
 
 export default function Join() {
-    const [isNotJoining, setIsNotJoining] = useState(true);
+    const [isJoining, setIsJoining] = useState(false);
 
     return (
         <div className="flex min-h-screen items-center justify-center">
@@ -17,27 +17,7 @@ export default function Join() {
                 </div>
                 <div className="border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] overflow-hidden">
                     <div className="p-7">
-                        {isNotJoining ? (
-                            <>
-                                <p className="font-semibold text-[28px] text-[#1B1F1A]">Welcome back!</p>
-                                <p className="text-[15px] text-[#5A6058]">Log in to keep your streaks going.</p>
-                                <div className="mt-5">
-                                    <p className="text-[14px] text-[#1B1F1A]">Email</p>
-                                    <input type="text" placeholder="you@example.com" className="w-full border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-2 mt-1 mb-3" />
-                                </div>
-                                <div className="mt-1">
-                                    <div className="w-full flex flex-row justify-between items-center">
-                                        <p className="text-[14px] text-[#1B1F1A]">Password</p>
-                                        <Link to="/forgot-password" className="text-[14px] text-[#2F6B47] underline hover:cursor-pointer">Forgot Password?</Link>
-                                    </div>
-                                    <input type="password" placeholder="••••••••" className="w-full border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-2 mt-1 mb-3" />
-                                </div>
-                                <button className="w-full bg-[#2F6B47] text-[#FFFFFF] font-semibold text-[16px] rounded-[10px] p-3 mt-3 mb-5 hover:bg-[#1F4A31]">Log In</button>
-                                <div className="w-full flex flex-row justify-center items-center">
-                                    <p className="text-[15px] text-[#5A6058] mt-1">New to Streakly? <button className="text-[15px] text-[#2F6B47] underline hover:cursor-pointer" onClick={() => setIsNotJoining(false)}>Create an account</button></p>
-                                </div>
-                            </>
-                        ) : (
+                        {isJoining ? (
                             <>
                                 <p className="font-semibold text-[28px] text-[#1B1F1A]">Create your account!</p>
                                 <p className="text-[15px] text-[#5A6058]">Start building habits that stick.</p>
@@ -55,7 +35,27 @@ export default function Join() {
                                 </div>
                                 <button className="w-full bg-[#2F6B47] text-[#FFFFFF] font-semibold text-[16px] rounded-[10px] p-3 mt-3 mb-5 hover:bg-[#1F4A31]">Create Account</button>
                                 <div className="w-full flex flex-row justify-center items-center">
-                                    <p className="text-[15px] text-[#5A6058] mt-1">Already have an account? <button className="text-[15px] text-[#2F6B47] underline hover:cursor-pointer" onClick={() => setIsNotJoining(true)}>Log in</button></p>
+                                    <p className="text-[15px] text-[#5A6058] mt-1">Already have an account? <button className="text-[15px] text-[#2F6B47] underline hover:cursor-pointer" onClick={() => setIsJoining(false)}>Log in</button></p>
+                                </div>
+                            </>
+                        ) : (
+                            <>
+                                <p className="font-semibold text-[28px] text-[#1B1F1A]">Welcome back!</p>
+                                <p className="text-[15px] text-[#5A6058]">Log in to keep your streaks going.</p>
+                                <div className="mt-5">
+                                    <p className="text-[14px] text-[#1B1F1A]">Email</p>
+                                    <input type="text" placeholder="you@example.com" className="w-full border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-2 mt-1 mb-3" />
+                                </div>
+                                <div className="mt-1">
+                                    <div className="w-full flex flex-row justify-between items-center">
+                                        <p className="text-[14px] text-[#1B1F1A]">Password</p>
+                                        <Link to="/forgot-password" className="text-[14px] text-[#2F6B47] underline hover:cursor-pointer">Forgot Password?</Link>
+                                    </div>
+                                    <input type="password" placeholder="••••••••" className="w-full border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-2 mt-1 mb-3" />
+                                </div>
+                                <button className="w-full bg-[#2F6B47] text-[#FFFFFF] font-semibold text-[16px] rounded-[10px] p-3 mt-3 mb-5 hover:bg-[#1F4A31]">Log In</button>
+                                <div className="w-full flex flex-row justify-center items-center">
+                                    <p className="text-[15px] text-[#5A6058] mt-1">New to Streakly? <button className="text-[15px] text-[#2F6B47] underline hover:cursor-pointer" onClick={() => setIsJoining(true)}>Create an account</button></p>
                                 </div>
                             </>
                         )}
