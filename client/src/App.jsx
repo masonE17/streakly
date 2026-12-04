@@ -1,5 +1,9 @@
 import Header from "./components/Header.jsx";
 import sprout from "./assets/sprout.svg";
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faX } from '@fortawesome/free-solid-svg-icons';
+
+import { useState } from "react";
 
 export default function App() {
     const date = new Date();
@@ -8,10 +12,26 @@ export default function App() {
         month: "long",
         day: "numeric",
     });
+
+    const [isCreatingHabit, setIsCreatingHabit] = useState(false);
+
     return (
         <div className="w-full">
             {/* Header */}
             <Header isToday={true} isStats={false} />
+
+            {isCreatingHabit && (
+                <div className="fixed inset-0 bg-black/70 backdrop-blur-sm z-110 flex items-center justify-center">
+                    <div className="w-110 bg-[#FFFFFF] border border-[#DDE0D8] rounded-[10px]">
+                        <div className="p-7">
+                            <div className="w-full flex flex-row justify-between items-center">
+                                <p className="font-semibold text-[24px] text-[#1B1F1A]">New habit</p>
+                                <FontAwesomeIcon icon={faX} className="text-[#5A6058] hover:cursor-pointer" onClick={() => setIsCreatingHabit(false)} />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            )}
 
             {/* Main */}
             <div className="w-full max-w-350 flex flex-row justify-center items-stretch border-2 border-red-500 mx-auto">
@@ -21,7 +41,7 @@ export default function App() {
                             <p className="text-[#5A6058] text-[16px]">{ dateFormatted }</p>
                             <p className="font-semibold text-[#1B1F1A] text-[34px]">Todays Tasks</p>
                         </div>
-                        <button className="w-30 bg-[#2F6B47] rounded-[5px] text-[#FFFFFF] text-[16px] font-semibold p-3 hover:bg-[#1F4A31]">New habit</button>
+                        <button className="w-30 bg-[#2F6B47] rounded-[5px] text-[#FFFFFF] text-[16px] font-semibold p-3 hover:bg-[#1F4A31]" onClick={() => setIsCreatingHabit(true)}>New habit</button>
                     </div>
                     <div className="w-full border-b-2 border-[#DDE0D8] mb-5"></div>
                     {/* Tasks out of 4 before new page */}
