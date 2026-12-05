@@ -35,7 +35,7 @@ export default function ForgotPassword() {
                                 <p className="text-[15px] text-[#5A6058]">No worries, we will send you a link.</p>
                                 <div className="mt-5">
                                     <p className="text-[14px] text-[#1B1F1A]">Email</p>
-                                    <input type="text" placeholder="you@example.com" className="w-full border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-2 mt-1 mb-3" />
+                                    <input type="text" placeholder="you@example.com" className="w-full border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-2 mt-1 mb-3 outline-none focus:border-[#2F6B47] focus:ring-1 focus:ring-[#2F6B47]" />
                                 </div>
                                 <button className="w-full bg-[#2F6B47] text-[#FFFFFF] font-semibold text-[16px] rounded-[10px] p-3 mt-3 hover:bg-[#1F4A31]" onClick={() => setIsSent(true)}>Send reset link</button>
                             </div>
