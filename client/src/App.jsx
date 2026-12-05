@@ -14,6 +14,8 @@ export default function App() {
     });
 
     const [isCreatingHabit, setIsCreatingHabit] = useState(false);
+    const [selectedFrequency, setSelectedFrequency] = useState("daily");
+    const [selectedColor, setSelectedColor] = useState("green");
 
     return (
         <div className="w-full">
@@ -27,6 +29,33 @@ export default function App() {
                             <div className="w-full flex flex-row justify-between items-center">
                                 <p className="font-semibold text-[24px] text-[#1B1F1A]">New habit</p>
                                 <FontAwesomeIcon icon={faX} className="text-[#5A6058] hover:cursor-pointer" onClick={() => setIsCreatingHabit(false)} />
+                            </div>
+                            <div className="flex flex-col justify-center items-start mt-5">
+                                <p className="font-semibold text-[14px] text-[#1B1F1A]">Habit name</p>
+                                <input type="text" placeholder="Read 20 minutes" className="w-full border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-2 mt-1 mb-3 text-[#1B1F1A] placeholder:text-[#1B1F1A] placeholder:text-[14px] outline-none focus:border-[#2F6B47] focus:ring-1 focus:ring-[#2F6B47]" />
+                            </div>
+                            <div className="flex flex-col justify-center items-start mt-1">
+                                <p className="font-semibold text-[14px] text-[#1B1F1A]">How often?</p>
+                                <div className="flex flex-row justify-start items-center gap-3 mt-1 mb-3">
+                                    <button type="button" className={`h-11 px-4 rounded-full border cursor-pointer ${selectedFrequency === "daily" ? "bg-[#E6F0E9] border-[#2F6B47] ring-1 ring-[#2F6B47] text-[#1F4A31] font-semibold text-[14px]" : "bg-[#FFFFFF] border-[#C9CDC4] text-[#1B1F1A] text-[14px]"}`} onClick={() => setSelectedFrequency("daily")}>Every day</button>
+                                    <button type="button" className={`h-11 px-4 rounded-full border cursor-pointer ${selectedFrequency === "weekdays" ? "bg-[#E6F0E9] border-[#2F6B47] ring-1 ring-[#2F6B47] text-[#1F4A31] font-semibold text-[14px]" : "bg-[#FFFFFF] border-[#C9CDC4] text-[#1B1F1A] text-[14px]"}`} onClick={() => setSelectedFrequency("weekdays")}>Weekdays</button>
+                                    <button type="button" className={`h-11 px-4 rounded-full border cursor-pointer ${selectedFrequency === "weekends" ? "bg-[#E6F0E9] border-[#2F6B47] ring-1 ring-[#2F6B47] text-[#1F4A31] font-semibold text-[14px]" : "bg-[#FFFFFF] border-[#C9CDC4] text-[#1B1F1A] text-[14px]"}`} onClick={() => setSelectedFrequency("weekends")}>Weekends</button>
+                                </div>
+                            </div>
+                            <div className="flex flex-col justify-center items-start mt-1">
+                                <p className="font-semibold text-[14px] text-[#1B1F1A]">Color</p>
+                                <div className="w-full flex flex-row justify-start items-center gap-2 mt-1 mb-3">
+                                    <div className="w-full flex flex-row justify-start items-center gap-3 mt-1 mb-3">
+                                        <button type="button" className={`w-8 h-8 bg-[#2F6B47] rounded-full cursor-pointer ${selectedColor === "green" ? "ring-2 ring-[#2F6B47] ring-offset-2 ring-offset-white" : ""}`} onClick={() => setSelectedColor("green")}></button>
+                                        <button type="button" className={`w-8 h-8 bg-[#1F5FA8] rounded-full cursor-pointer ${selectedColor === "blue" ? "ring-2 ring-[#1F5FA8] ring-offset-2 ring-offset-white" : ""}`} onClick={() => setSelectedColor("blue")}></button>
+                                        <button type="button" className={`w-8 h-8 bg-[#B5531F] rounded-full cursor-pointer ${selectedColor === "orange" ? "ring-2 ring-[#B5531F] ring-offset-2 ring-offset-white" : ""}`} onClick={() => setSelectedColor("orange")}></button>
+                                        <button type="button" className={`w-8 h-8 bg-[#5B3FA0] rounded-full cursor-pointer ${selectedColor === "purple" ? "ring-2 ring-[#5B3FA0] ring-offset-2 ring-offset-white" : ""}`} onClick={() => setSelectedColor("purple")}></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div className="flex flex-row justify-end items-center gap-3 mt-5">
+                                <button className="border border-[#DDE0D8] rounded-[5px] text-[#1B1F1A] text-[14px] font-semibold px-4 py-2 hover:bg-[#F9FAF7] hover:cursor-pointer" onClick={() => setIsCreatingHabit(false)}>Cancel</button>
+                                <button className="bg-[#2F6B47] rounded-[5px] text-[#FFFFFF] text-[14px] font-semibold px-4 py-2 hover:bg-[#1F4A31] hover:cursor-pointer">Create habit</button>
                             </div>
                         </div>
                     </div>

@@ -23,15 +23,15 @@ export default function Join() {
                                 <p className="text-[15px] text-[#5A6058]">Start building habits that stick.</p>
                                 <div className="mt-5">
                                     <p className="text-[14px] text-[#1B1F1A]">Username</p>
-                                    <input type="text" placeholder="you" className="w-full border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-2 mt-1 mb-3" />
+                                    <input type="text" placeholder="you" className="w-full border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-2 mt-1 mb-3 outline-none focus:border-[#2F6B47] focus:ring-1 focus:ring-[#2F6B47]" />
                                 </div>
                                 <div className="mt-1">
                                     <p className="text-[14px] text-[#1B1F1A]">Email</p>
-                                    <input type="text" placeholder="you@example.com" className="w-full border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-2 mt-1 mb-3" />
+                                    <input type="text" placeholder="you@example.com" className="w-full border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-2 mt-1 mb-3 outline-none focus:border-[#2F6B47] focus:ring-1 focus:ring-[#2F6B47]" />
                                 </div>
                                 <div className="mt-1">
                                     <p className="text-[14px] text-[#1B1F1A]">Password</p>
-                                    <input type="password" placeholder="••••••••" className="w-full border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-2 mt-1 mb-3" />
+                                    <input type="password" placeholder="••••••••" className="w-full border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-2 mt-1 mb-3 outline-none focus:border-[#2F6B47] focus:ring-1 focus:ring-[#2F6B47]" />
                                 </div>
                                 <button className="w-full bg-[#2F6B47] text-[#FFFFFF] font-semibold text-[16px] rounded-[10px] p-3 mt-3 mb-5 hover:bg-[#1F4A31]">Create Account</button>
                                 <div className="w-full flex flex-row justify-center items-center">
@@ -44,14 +44,14 @@ export default function Join() {
                                 <p className="text-[15px] text-[#5A6058]">Log in to keep your streaks going.</p>
                                 <div className="mt-5">
                                     <p className="text-[14px] text-[#1B1F1A]">Email</p>
-                                    <input type="text" placeholder="you@example.com" className="w-full border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-2 mt-1 mb-3" />
+                                    <input type="text" placeholder="you@example.com" className="w-full border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-2 mt-1 mb-3 outline-none focus:border-[#2F6B47] focus:ring-1 focus:ring-[#2F6B47]" />
                                 </div>
                                 <div className="mt-1">
                                     <div className="w-full flex flex-row justify-between items-center">
                                         <p className="text-[14px] text-[#1B1F1A]">Password</p>
                                         <Link to="/forgot-password" className="text-[14px] text-[#2F6B47] underline hover:cursor-pointer">Forgot Password?</Link>
                                     </div>
-                                    <input type="password" placeholder="••••••••" className="w-full border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-2 mt-1 mb-3" />
+                                    <input type="password" placeholder="••••••••" className="w-full border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-2 mt-1 mb-3 outline-none focus:border-[#2F6B47] focus:ring-1 focus:ring-[#2F6B47]" />
                                 </div>
                                 <button className="w-full bg-[#2F6B47] text-[#FFFFFF] font-semibold text-[16px] rounded-[10px] p-3 mt-3 mb-5 hover:bg-[#1F4A31]">Log In</button>
                                 <div className="w-full flex flex-row justify-center items-center">
