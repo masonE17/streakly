@@ -2,6 +2,10 @@ import Header from "./components/Header.jsx";
 import sprout from "./assets/sprout.svg";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faX } from '@fortawesome/free-solid-svg-icons';
+import { faFire } from '@fortawesome/free-solid-svg-icons';
+import { faArrowRight } from '@fortawesome/free-solid-svg-icons';
+import { faCircleCheck } from '@fortawesome/free-solid-svg-icons';
+import { faCircle } from '@fortawesome/free-regular-svg-icons';
 
 import { useState } from "react";
 
@@ -77,58 +81,58 @@ export default function App() {
                     <div className="w-full flex-1 flex flex-col gap-3 mt-3">
 
                         <div className="w-full flex-1 flex flex-row justify-between items-center border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-7">
-                            <div className="flex flex-row justify-center items-center gap-2">
-                                <p>ICON</p>
+                            <div className="flex flex-row justify-center items-center gap-4">
+                                <p className="text-[#2F6B47] text-[38px]"><FontAwesomeIcon icon={faCircleCheck} /></p>
                                 <div className="flex flex-col justify-center items-start">
                                     <p className="font-semibold text-[#1B1F1A] text-[20px]">Read 20 minutes</p>
                                     <p className="text-[#5A6058] text-[14px] -mt-px">Every day</p>
                                 </div>
                             </div>
-                            <div className="flex flex-row justify-center items-center gap-2">
-                                <p>(ICON) 5 days</p>
-                                <p>ICON</p>
+                            <div className="flex flex-row justify-center items-center gap-4">
+                                <p className="text-[#9A4A14] font-semibold"><FontAwesomeIcon icon={faFire} /> 5 days</p>
+                                <p className="text-[#5A6058] hover:cursor-pointer hover:text-[#2F6B47] text-[18px]"><FontAwesomeIcon icon={faArrowRight} /></p>
                             </div>
                         </div>
 
                         <div className="w-full flex-1 flex flex-row justify-between items-center border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-7">
-                            <div className="flex flex-row justify-center items-center gap-2">
-                                <p>ICON</p>
+                            <div className="flex flex-row justify-center items-center gap-4">
+                                <p className="text-[#2F6B47] text-[38px]"><FontAwesomeIcon icon={faCircleCheck} /></p>
                                 <div className="flex flex-col justify-center items-start">
                                     <p className="font-semibold text-[#1B1F1A] text-[20px]">Drink 1/2 gallon of water</p>
                                     <p className="text-[#5A6058] text-[14px] -mt-px">Every day</p>
                                 </div>
                             </div>
-                            <div className="flex flex-row justify-center items-center gap-2">
-                                <p>(ICON) 12 days</p>
-                                <p>ICON</p>
+                            <div className="flex flex-row justify-center items-center gap-4">
+                                <p className="text-[#9A4A14] font-semibold"><FontAwesomeIcon icon={faFire} /> 12 days</p>
+                                <p className="text-[#5A6058] hover:cursor-pointer hover:text-[#2F6B47] text-[18px]"><FontAwesomeIcon icon={faArrowRight} /></p>
                             </div>
                         </div>
 
                         <div className="w-full flex-1 flex flex-row justify-between items-center border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-7">
-                            <div className="flex flex-row justify-center items-center gap-2">
-                                <p>ICON</p>
+                            <div className="flex flex-row justify-center items-center gap-4">
+                                <p className="text-[#5A6058] text-[38px]"><FontAwesomeIcon icon={faCircle} /></p>
                                 <div className="flex flex-col justify-center items-start">
                                     <p className="font-semibold text-[#1B1F1A] text-[20px]">Go for a 20 minute walk</p>
                                     <p className="text-[#5A6058] text-[14px] -mt-px">Every day</p>
                                 </div>
                             </div>
-                            <div className="flex flex-row justify-center items-center gap-2">
-                                <p>(ICON) 3 days</p>
-                                <p>ICON</p>
+                            <div className="flex flex-row justify-center items-center gap-4">
+                                <p className="text-[#9A4A14] font-semibold"><FontAwesomeIcon icon={faFire} /> 3 days</p>
+                                <p className="text-[#5A6058] hover:cursor-pointer hover:text-[#2F6B47] text-[18px]"><FontAwesomeIcon icon={faArrowRight} /></p>
                             </div>
                         </div>
 
                         <div className="w-full flex-1 flex flex-row justify-between items-center border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-7">
-                            <div className="flex flex-row justify-center items-center gap-2">
-                                <p>ICON</p>
+                            <div className="flex flex-row justify-center items-center gap-4">
+                                <p className="text-[#5A6058] text-[38px]"><FontAwesomeIcon icon={faCircle} /></p>
                                 <div className="flex flex-col justify-center items-start">
                                     <p className="font-semibold text-[#1B1F1A] text-[20px]">Practice spanish</p>
                                     <p className="text-[#5A6058] text-[14px] -mt-px">Once a week</p>
                                 </div>
                             </div>
-                            <div className="flex flex-row justify-center items-center gap-2">
-                                <p>(ICON) 0 days</p>
-                                <p>ICON</p>
+                            <div className="flex flex-row justify-center items-center gap-4">
+                                <p className="text-[#9A4A14] font-semibold"><FontAwesomeIcon icon={faFire} /> 0 days</p>
+                                <p className="text-[#5A6058] hover:cursor-pointer hover:text-[#2F6B47] text-[18px]"><FontAwesomeIcon icon={faArrowRight} /></p>
                             </div>
                         </div>
 
