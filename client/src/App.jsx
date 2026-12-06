@@ -63,8 +63,8 @@ export default function App() {
             )}
 
             {/* Main */}
-            <div className="w-full max-w-350 flex flex-row justify-center items-stretch border-2 border-red-500 mx-auto">
-                <div className="w-full max-w-250 flex flex-col border-2 border-black p-2">
+            <div className="w-full max-w-350 flex flex-row justify-center items-stretch mx-auto mt-5 gap-5">
+                <div className="w-full max-w-250 flex flex-col p-2">
                     <div className="w-full flex flex-row justify-between items-center px-3 pb-3">
                         <div className="flex flex-col justify-center items-start">
                             <p className="text-[#5A6058] text-[16px]">{ dateFormatted }</p>
@@ -138,7 +138,7 @@ export default function App() {
 
                     </div>
                 </div>
-                <div className="w-full max-w-100 flex flex-col border-2 border-black p-2">
+                <div className="w-full max-w-100 flex flex-col p-2">
                     <div className="border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-5">
                         <p className="font-semibold text-[#1B1F1A] text-[20px]">This week</p>
                         <div className="w-full flex flex-row justify-center items-center gap-2 mt-3 mb-5">
