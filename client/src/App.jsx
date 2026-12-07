@@ -1,4 +1,5 @@
 import Header from "./components/Header.jsx";
+import Footer from "./components/Footer.jsx";
 import sprout from "./assets/sprout.svg";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faX } from '@fortawesome/free-solid-svg-icons';
@@ -67,7 +68,7 @@ export default function App() {
             )}
 
             {/* Main */}
-            <div className="w-full max-w-350 flex flex-row justify-center items-stretch mx-auto mt-5 gap-5">
+            <div className="w-full max-w-350 flex flex-row justify-center items-stretch mx-auto mt-5 mb-8 gap-5">
                 <div className="w-full max-w-250 flex flex-col p-2">
                     <div className="w-full flex flex-row justify-between items-center px-3 pb-3">
                         <div className="flex flex-col justify-center items-start">
@@ -196,6 +197,7 @@ export default function App() {
                     </div>
                 </div>
             </div>
+            <Footer />
         </div>
     );
 }
