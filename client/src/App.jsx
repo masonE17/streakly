@@ -23,7 +23,7 @@ export default function App() {
     const [selectedColor, setSelectedColor] = useState("green");
 
     return (
-        <div className="w-full">
+        <div className="w-full min-h-screen flex flex-col">
             {/* Header */}
             <Header isToday={true} isStats={false} />
 
@@ -81,7 +81,7 @@ export default function App() {
                     {/* Tasks out of 4 before new page */}
                     <div className="w-full flex-1 flex flex-col gap-3 mt-3">
 
-                        <div className="w-full flex-1 flex flex-row justify-between items-center border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-7">
+                        <div className="w-full flex-1 flex flex-row justify-between items-center border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-4">
                             <div className="flex flex-row justify-center items-center gap-4">
                                 <p className="text-[#2F6B47] text-[38px]"><FontAwesomeIcon icon={faCircleCheck} /></p>
                                 <div className="flex flex-col justify-center items-start">
@@ -95,7 +95,7 @@ export default function App() {
                             </div>
                         </div>
 
-                        <div className="w-full flex-1 flex flex-row justify-between items-center border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-7">
+                        <div className="w-full flex-1 flex flex-row justify-between items-center border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-4">
                             <div className="flex flex-row justify-center items-center gap-4">
                                 <p className="text-[#2F6B47] text-[38px]"><FontAwesomeIcon icon={faCircleCheck} /></p>
                                 <div className="flex flex-col justify-center items-start">
@@ -109,7 +109,7 @@ export default function App() {
                             </div>
                         </div>
 
-                        <div className="w-full flex-1 flex flex-row justify-between items-center border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-7">
+                        <div className="w-full flex-1 flex flex-row justify-between items-center border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-4">
                             <div className="flex flex-row justify-center items-center gap-4">
                                 <p className="text-[#5A6058] text-[38px]"><FontAwesomeIcon icon={faCircle} /></p>
                                 <div className="flex flex-col justify-center items-start">
@@ -123,7 +123,7 @@ export default function App() {
                             </div>
                         </div>
 
-                        <div className="w-full flex-1 flex flex-row justify-between items-center border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-7">
+                        <div className="w-full flex-1 flex flex-row justify-between items-center border border-[#DDE0D8] rounded-[10px] bg-[#FFFFFF] p-4">
                             <div className="flex flex-row justify-center items-center gap-4">
                                 <p className="text-[#5A6058] text-[38px]"><FontAwesomeIcon icon={faCircle} /></p>
                                 <div className="flex flex-col justify-center items-start">

@@ -6,7 +6,7 @@ export default function Footer() {
     const gitHubLink = "https://github.com/masonE17/streakly";
 
     return (
-        <div className="bg-white py-3 border-t border-[#DDE0D8]">
+        <div className="mt-auto bg-white py-3 border-t border-[#DDE0D8]">
             <div className="w-full max-w-280 mx-auto p-1">
                 <div className="flex flex-row justify-between items-center">
                     <div className="flex flex-row justify-center items-center gap-1">
