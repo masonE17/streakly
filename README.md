@@ -2,7 +2,7 @@
 - Build habits that stick.
 - Streakly is a full-stack habit tracker built with React and a Node.js + Express REST API. Create habits, check them off each day, and track your streaks with a monthly calendar heatmap, all backed by PostgreSQL on Supabase.
 
-🚧 **Currently in progress. Live demo coming soon!**
+**Currently in progress. Live demo coming soon!**
 
 ## Features
 - **Auth**: sign up or log in securely with Supabase Auth, with every API request verified on the server
